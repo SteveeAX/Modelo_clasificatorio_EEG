@@ -1,0 +1,26 @@
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.py[cod]
+
+# Entornos locales
+.venv/
+venv/
+env/
+
+# Datos EEG y salidas generadas
+chbmit_data/
+chbmit_filtered/
+salidas_modelos_v3/
+*.edf
+*.fif
+*.npy
+*.npz
+*.csv
+
+# Documentos locales de trabajo
+*.docx
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
